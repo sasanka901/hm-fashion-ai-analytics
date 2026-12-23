@@ -221,3 +221,61 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# =========================
+# DATASETS
+# =========================
+data/raw/
+data/processed/
+*.csv
+*.parquet
+*.xlsx
+
+# =========================
+# PYTHON
+# =========================
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# =========================
+# ENVIRONMENT VARIABLES
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# VIRTUAL ENVIRONMENTS
+# =========================
+venv/
+.venv/
+env/
+
+# =========================
+# SECRETS & CREDENTIALS
+# =========================
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# =========================
+# IDE & EDITORS
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# LOGS
+# =========================
+*.log
+
+# =========================
+# OS FILES
+# =========================
+.DS_Store
+Thumbs.db
