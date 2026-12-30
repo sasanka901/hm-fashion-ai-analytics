@@ -1,0 +1,102 @@
+version: 2
+sources:
+  - name: dbo
+    database: HM_Lakehouse
+    schema: dbo
+    description: Source data from HM_Lakehouse
+    tables:
+      - name: silver_articles
+        description: Source table silver_articles
+        columns:
+          - name: article_id
+            description: Column article_id in silver_articles
+          - name: product_code
+            description: Column product_code in silver_articles
+          - name: prod_name
+            description: Column prod_name in silver_articles
+          - name: product_type_no
+            description: Column product_type_no in silver_articles
+          - name: product_type_name
+            description: Column product_type_name in silver_articles
+          - name: product_group_name
+            description: Column product_group_name in silver_articles
+          - name: graphical_appearance_no
+            description: Column graphical_appearance_no in silver_articles
+          - name: graphical_appearance_name
+            description: Column graphical_appearance_name in silver_articles
+          - name: colour_group_code
+            description: Column colour_group_code in silver_articles
+          - name: colour_group_name
+            description: Column colour_group_name in silver_articles
+          - name: perceived_colour_value_id
+            description: Column perceived_colour_value_id in silver_articles
+          - name: perceived_colour_value_name
+            description: Column perceived_colour_value_name in silver_articles
+          - name: perceived_colour_master_id
+            description: Column perceived_colour_master_id in silver_articles
+          - name: perceived_colour_master_name
+            description: Column perceived_colour_master_name in silver_articles
+          - name: department_no
+            description: Column department_no in silver_articles
+          - name: department_name
+            description: Column department_name in silver_articles
+          - name: index_code
+            description: Column index_code in silver_articles
+          - name: index_name
+            description: Column index_name in silver_articles
+          - name: index_group_no
+            description: Column index_group_no in silver_articles
+          - name: index_group_name
+            description: Column index_group_name in silver_articles
+          - name: section_no
+            description: Column section_no in silver_articles
+          - name: section_name
+            description: Column section_name in silver_articles
+          - name: garment_group_no
+            description: Column garment_group_no in silver_articles
+          - name: garment_group_name
+            description: Column garment_group_name in silver_articles
+          - name: detail_desc
+            description: Column detail_desc in silver_articles
+          - name: _source_file
+            description: Column _source_file in silver_articles
+          - name: _ingested_at
+            description: Column _ingested_at in silver_articles
+      - name: silver_customers
+        description: Source table silver_customers
+        columns:
+          - name: customer_id
+            description: Column customer_id in silver_customers
+          - name: FN
+            description: Column FN in silver_customers
+          - name: Active
+            description: Column Active in silver_customers
+          - name: club_member_status
+            description: Column club_member_status in silver_customers
+          - name: fashion_news_frequency
+            description: Column fashion_news_frequency in silver_customers
+          - name: age
+            description: Column age in silver_customers
+          - name: postal_code
+            description: Column postal_code in silver_customers
+          - name: _source_file
+            description: Column _source_file in silver_customers
+          - name: _ingested_at
+            description: Column _ingested_at in silver_customers
+      - name: silver_transactions
+        description: Source table silver_transactions
+        columns:
+          - name: t_dat
+            description: Column t_dat in silver_transactions
+          - name: customer_id
+            description: Column customer_id in silver_transactions
+          - name: article_id
+            description: Column article_id in silver_transactions
+          - name: price
+            description: Column price in silver_transactions
+          - name: sales_channel_id
+            description: Column sales_channel_id in silver_transactions
+          - name: _source_file
+            description: Column _source_file in silver_transactions
+          - name: _ingested_at
+            description: Column _ingested_at in silver_transactions
