@@ -590,12 +590,12 @@ Provides insights into customer purchasing behavior.
 #### 10.3 Product Performance
 Provides insights about product sales
 
-<img width="1612" height="916" alt="image" src="https://github.com/user-attachments/assets/faf7c9bf-8772-4a14-9035-28bf2bcfda9d" />
+<img width="1616" height="916" alt="Screenshot 2026-12-31 132131" src="https://github.com/user-attachments/assets/aeb935ad-0880-41bf-878c-3b78d713d9de" />
 
 #### 10.4 Sales Channel analysis
 Give an overview about physical and online sales
 
-<img width="1612" height="915" alt="image" src="https://github.com/user-attachments/assets/043111d5-8288-4c10-bac6-43a296ace63a" />
+<img width="1613" height="913" alt="Screenshot 2026-12-31 132154" src="https://github.com/user-attachments/assets/cd05e56f-43ec-4966-a690-f57b5f53f50b" />
 
 #### 10.5 Time and Trend analysis
 Provides and overview about sales patterns
